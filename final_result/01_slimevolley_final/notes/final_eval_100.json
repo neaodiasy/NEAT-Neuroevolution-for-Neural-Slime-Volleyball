@@ -1,0 +1,29 @@
+{
+  "activation_counts": {
+    "gauss": 5,
+    "identity": 7,
+    "relu": 4,
+    "sigmoid": 10,
+    "sin": 11,
+    "tanh": 7
+  },
+  "draw_win_rate": 0.95,
+  "enabled_connections": 43,
+  "episodes": 100,
+  "lose_rate": 0.05,
+  "losing_seeds": [
+    32131,
+    32137,
+    32145,
+    32160,
+    32199
+  ],
+  "max_score": 3.0,
+  "mean_score": 0.33000001311302185,
+  "mean_steps": 3000.0,
+  "min_score": -1.0,
+  "nodes": 44,
+  "std_score": 0.6936137080192566,
+  "total_connections": 240,
+  "win_rate": 0.31
+}

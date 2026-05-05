@@ -1,0 +1,32 @@
+{
+  "architecture_evolved_with": "NEAT-like mutation and selection",
+  "complexity_penalty": 0.0012,
+  "generations": 16,
+  "genome": {
+    "activation_counts": {
+      "elu": 0,
+      "identity": 0,
+      "relu": 0,
+      "sigmoid": 0,
+      "tanh": 2
+    },
+    "enabled_connections": 9,
+    "hidden_nodes": 2,
+    "nodes": 5,
+    "total_connections": 11
+  },
+  "lr": 0.03,
+  "metrics": {
+    "train_acc": 0.982421875,
+    "train_loss": 0.04059305042028427,
+    "val_acc": 0.984375,
+    "val_loss": 0.05425185710191727
+  },
+  "no_recurrent_connections": true,
+  "population_size": 34,
+  "samples": 640,
+  "seed": 9300,
+  "task": "spiral",
+  "train_steps": 220,
+  "weights_trained_with": "JAX backpropagation / Adam"
+}

@@ -1,0 +1,12 @@
+method,role,eval_scope,mean_score,win_rate,draw_win_rate,lose_rate,nodes,enabled_connections,key_takeaway
+direct_g30,initial direct baseline,100 episodes,-4.90,0.000,0.000,1.000,4,11,"Runnable scaffold only; almost always lost 5 points."
+survival_aug_table_v5_g60,augmented observation + action table survival route,100 episodes,-3.64,0.000,0.000,1.000,19,46,"First meaningful movement/contact improvement, but still all-loss."
+survival_aug_table_v6_g180,defensive survival plateau,0-999 audit,-0.020,0.037,0.943,0.057,37,12,"Learned robust defense and many draws; not yet positive on robust audit."
+stage2_attack_v1_g80,attack refinement ablation,0-999 audit,-0.215,0.328,0.588,0.412,41,43,"Increased wins but broke defense; too volatile."
+stage2_attack_drawsafe_v2_g80,first passing draw-safe policy,0-999 audit,+0.007,0.102,0.903,0.097,38,17,"First robust mean > 0; still thin margin."
+stage2_drawsafe_v3_g60,over-conservative draw-safe ablation,0-999 audit,-0.006,0.041,0.953,0.047,38,18,"Reduced losses but also suppressed wins; rejected."
+stage2_grid_v5_balanced_lowhard_g35,attack champion from screen grid,combined 0-1999,+0.058,0.188,0.859,0.142,44,41,"Raised mean and win rate but was riskier."
+stage2_attack_lossctrl_v6_screen_g40,final selected champion,combined 0-1999,+0.204,0.237,0.920,0.081,44,43,"Best overall: higher mean/win rate and lower lose rate than attack champion."
+stage2_lossctrl_v7_frontier_screen_g40,rejected follow-up,matched 0-399 / 1000-1399,+0.108 / +0.155,0.190 / 0.215,0.903 / 0.910,0.098 / 0.090,44,47,"Final 100 looked strong, but matched audit regressed; rejected."
+stage2_league_v8_screen_g30,research league ablation,matched 0-399 / 1000-1399,+0.160 / +0.128,0.210 / 0.198,0.925 / 0.910,0.075 / 0.090,44,46,"Self-play/league auxiliary was tested; safer small sample but worse transfer than final champion."
+stage3_multibucket_paired_v4,final GA-gap refinement attempt,matched 0-399 / 1000-1399,+0.123 / +0.120,0.203 / 0.205,0.873 / 0.878,0.128 / 0.123,46,48,"Strict multi-bucket parent-paired validation still failed fixed matched transfer; rejected."

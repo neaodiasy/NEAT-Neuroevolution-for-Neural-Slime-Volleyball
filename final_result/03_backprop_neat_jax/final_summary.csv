@@ -1,0 +1,4 @@
+task,val_acc,val_loss,train_acc,hidden_nodes,enabled_connections,nodes,activation_counts,decision_boundary,network,evolution,summary
+circle,0.9807692307692307,0.0662403330206871,0.9807692307692307,3,8,6,"sigmoid:2; tanh:1",outputs/backprop_neat/circle/circle_decision_boundary.png,outputs/backprop_neat/circle/circle_network.png,outputs/backprop_neat/circle/circle_evolution.png,outputs/backprop_neat/circle/summary.json
+xor,1.0,0.01734713651239872,0.9927884615384616,3,7,6,"relu:1; sigmoid:1; tanh:1",outputs/backprop_neat/xor/xor_decision_boundary.png,outputs/backprop_neat/xor/xor_network.png,outputs/backprop_neat/xor/xor_evolution.png,outputs/backprop_neat/xor/summary.json
+spiral,0.984375,0.05425185710191727,0.982421875,2,9,5,"tanh:2",outputs/backprop_neat/spiral_refined/spiral_decision_boundary.png,outputs/backprop_neat/spiral_refined/spiral_network.png,outputs/backprop_neat/spiral_refined/spiral_evolution.png,outputs/backprop_neat/spiral_refined/summary.json

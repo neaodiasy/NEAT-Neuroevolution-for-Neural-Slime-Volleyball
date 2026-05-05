@@ -1,0 +1,8 @@
+numpy>=1.22
+scipy>=1.9
+matplotlib>=3.7
+imageio>=2.31
+neat-python>=0.92
+jax==0.4.30
+jaxlib==0.4.30
+slimevolleygym

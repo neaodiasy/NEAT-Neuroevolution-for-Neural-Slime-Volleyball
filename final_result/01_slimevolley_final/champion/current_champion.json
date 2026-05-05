@@ -1,0 +1,55 @@
+{
+  "champion_id": "stage2_attack_lossctrl_v6_screen_g40",
+  "created_at": "2026-04-29",
+  "genome_copy": "outputs/champions/current_best_genome.pkl",
+  "genome_source": "outputs/runs/stage2_attack_lossctrl_v6_screen_g40/best_genome.pkl",
+  "genome_symlink": "outputs/champions/current_best_genome.link.pkl",
+  "method": "from-scratch feed-forward NEAT, augmented observations, table action outputs, loss-control refinement",
+  "no_ga_weights_or_demos": true,
+  "full_internal_ai_audit": {
+    "seed_0_999": {
+      "mean_score": 0.20200000703334808,
+      "win_rate": 0.234,
+      "draw_win_rate": 0.924,
+      "lose_rate": 0.076,
+      "min_score": -2.0,
+      "max_score": 3.0
+    },
+    "seed_1000_1999": {
+      "mean_score": 0.20600000023841858,
+      "win_rate": 0.24,
+      "draw_win_rate": 0.915,
+      "lose_rate": 0.085,
+      "min_score": -2.0,
+      "max_score": 4.0
+    },
+    "combined_0_1999": {
+      "mean_score": 0.20400000363588333,
+      "win_rate": 0.237,
+      "draw_win_rate": 0.9195,
+      "lose_rate": 0.0805
+    }
+  },
+  "topology": {
+    "nodes": 44,
+    "enabled_connections": 43,
+    "total_connections": 240,
+    "activation_counts": {
+      "gauss": 5,
+      "identity": 7,
+      "relu": 4,
+      "sigmoid": 10,
+      "sin": 11,
+      "tanh": 7
+    }
+  },
+  "artifacts": {
+    "eval_0_999": "outputs/evals/stage2_attack_lossctrl_v6_screen_g40_seed0_999.json",
+    "eval_1000_1999": "outputs/evals/stage2_attack_lossctrl_v6_screen_g40_seed1000_1999.json",
+    "network_graph": "outputs/figures/stage2_attack_lossctrl_v6_screen_g40_network.png",
+    "activation_chart": "outputs/figures/stage2_attack_lossctrl_v6_screen_g40_activation_counts.png",
+    "curves": "outputs/figures/stage2_attack_lossctrl_v6_screen_g40/",
+    "gif": "outputs/gifs/stage2_attack_lossctrl_v6_screen_g40_selected.gif",
+    "full_audit_note": "outputs/refinement_sessions/stage2_attack_lossctrl_v6_screen/full_audit.md"
+  }
+}

@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated experiments and reruns.
+outputs/
+
+# Local notebooks / scratch files.
+*.ipynb_checkpoints/
+
+# Logs and temporary files.
+*.log
+*.tmp
+
